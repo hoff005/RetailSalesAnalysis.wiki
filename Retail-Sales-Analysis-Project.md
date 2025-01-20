@@ -3,7 +3,7 @@
 This is a retail sales data cleaning and Exploratory Data Analysis (EDA) project based upon the an abridged version of this dataset: https://www.kaggle.com/datasets/sahilprajapati143/retail-analysis-large-dataset/data
 I have taken a sample of 9,880 rows for example purposes and worked on the following: 
 
-**Data cleaning **
+**Data Cleaning**
 -	creating a staging copy of the database table, 
 -	splitting fields into more logical/understandable names using regular expressions
 -	reformatted some numbers with rounding for readability  
