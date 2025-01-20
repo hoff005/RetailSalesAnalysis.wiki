@@ -789,7 +789,7 @@ table.MsoTableGrid
 	mso-font-kerning:1.0pt;
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
-</styl>
+</style>
 <![endif]-->
 </head>
 
