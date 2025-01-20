@@ -10,7 +10,8 @@ I have taken a sample of 9,880 rows for example purposes and worked on the follo
 -	appended phone numbers and date formats with SUBSTRING functionalities
 -	appended blank values to NULLs, sought to update these fields/rows where possible and found and removed duplicates using window functions. 
 
-**Exploratory Data Analysis (EDA) **
+**Exploratory Data Analysis (EDA)**
+
 Where analysis was conducted with the following insights to be gleaned, in focus:
 
 **Sales Performance Insights**
