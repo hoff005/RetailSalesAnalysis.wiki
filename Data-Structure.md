@@ -640,7 +640,7 @@ href="file:///C:/Users/Shane/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -706,7 +706,7 @@ href="file:///C:/Users/Shane/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
