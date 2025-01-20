@@ -20,7 +20,7 @@ Where analysis was conducted with the following insights to be gleaned, in focus
 comparison
 -	What is the average order value (AOV)?    
 
-**Customer Insights **
+**Customer Insights**
 -	Do top spending customers follow a particular: gender, age and/or income
 pattern?
 -	Percentages of customers by: gender, age and income
